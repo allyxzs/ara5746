@@ -1,0 +1,10 @@
+name: ara5746
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Personal Digital Libraries Organizer — personal digital libraries organizer with cards, collections, records and shared responsibilities (ARA 5746, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5746:
+    main: src/main.cr
